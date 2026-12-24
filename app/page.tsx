@@ -1,0 +1,1 @@
+import {Lab} from "@/components/Labs"; import {projectBySlug} from "@/data/projects"; export default function Page(){const p=projectBySlug("student-records")!;return <main className="wrap section"><h1>{p.title}</h1><p>{p.summary} — Guided demonstration</p><Lab project={p}/></main>}
